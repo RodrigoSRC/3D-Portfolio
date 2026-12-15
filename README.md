@@ -18,6 +18,4 @@ npm run build
 
 O rascunho reúne quatro cases em destaque e dois complementares, em PT/EN. Os relatos profissionais usam descrições de alto nível e atribuição genérica à contribuição em equipe; as ilustrações são conceituais. Isso não constitui autorização jurídica para divulgação. Histórico profissional e PDFs mantêm identificação da empresa; os PDFs originais precisam de revisão antes de qualquer publicação. O contrato e seu link de acesso não integram o repositório.
 
-BeTalent e Vituax apontam para repositórios públicos. Não há demo anunciada para esses desafios. Barber Pro não integra a seleção atual.
-
-Implementação local na branch `codex/editor-essencial`. Nenhum deploy ou push faz parte desta entrega.
+Os desafios técnicos incluem BeTalent, Vituax, Devnology, Gipyware, AeroScan e Cercle, com descrições e stacks conferidas nos repositórios públicos. Vituax aponta para a branch `release`; Cercle aponta para `feat/resale-cancel-order-item`, onde estão as implementações de listagem e devolução. Não há demos anunciadas para esses desafios. Barber Pro não integra a seleção atual.

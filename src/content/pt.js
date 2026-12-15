@@ -240,6 +240,45 @@ export default {
         tags: ["React", "TypeScript", "Node.js", "Prisma"],
         url: "https://github.com/RodrigoSRC/TestTecVix/tree/release",
       },
+      {
+        name: "Devnology",
+        type: "Automação · crawler e extração de dados",
+        description:
+          "Coleta paginada de livros e exportação JSON/CSV, com persistência opcional em PostgreSQL. Inclui Playwright para conteúdo dinâmico e classificação opcional por IA.",
+        tags: [
+          "Node.js",
+          "TypeScript",
+          "Cheerio",
+          "Playwright",
+          "PostgreSQL",
+          "Docker",
+        ],
+        url: "https://github.com/RodrigoSRC/TesteTraineeCrawler",
+      },
+      {
+        name: "Gipyware",
+        type: "Full stack · chat com IA local",
+        description:
+          "Chat com histórico de conversas em MySQL e IA local via LangChain e Ollama, incluindo uma ferramenta de busca na web.",
+        tags: ["Next.js", "Prisma", "MySQL", "LangChain", "Ollama", "Docker"],
+        url: "https://github.com/RodrigoSRC/fullstack-engineer-test",
+      },
+      {
+        name: "AeroScan",
+        type: "Full stack · triagem de ocorrências",
+        description:
+          "Triagem de ocorrências de drones com agrupamento de alertas, cálculo de prioridade e validação das transições de status.",
+        tags: ["React", "NestJS", "MongoDB", "TanStack Query", "Zod", "Vitest"],
+        url: "https://github.com/RodrigoSRC/testeAeroScan",
+      },
+      {
+        name: "Cercle",
+        type: "Back-end · pedidos e devoluções",
+        description:
+          "API em Go para listagem e devolução de itens, com validações e cancelamento idempotente. Implementação na branch feat/resale-cancel-order-item.",
+        tags: ["Go", "Gin", "PostgreSQL", "sqlc", "DDD", "Clean Architecture"],
+        url: "https://github.com/RodrigoSRC/test-devjr-fullstack-cercle/tree/feat/resale-cancel-order-item",
+      },
     ],
   },
   experience: {
@@ -282,19 +321,48 @@ export default {
     skills: [
       {
         title: "Interfaces",
-        items: ["React", "Next.js", "TypeScript", "React Native"],
+        items: [
+          "React",
+          "Next.js",
+          "TypeScript",
+          "React Native",
+          "TanStack Query",
+          "React Hook Form",
+        ],
       },
       {
         title: "APIs e dados",
-        items: ["Node.js", "NestJS", "PostgreSQL", "MongoDB", "Prisma"],
+        items: [
+          "Node.js",
+          "NestJS",
+          "Go",
+          "PostgreSQL",
+          "MySQL",
+          "MongoDB",
+          "Prisma",
+        ],
       },
       {
         title: "Qualidade e entrega",
-        items: ["Jest", "Playwright", "Docker", "GitHub Actions"],
+        items: [
+          "Jest",
+          "Vitest",
+          "Playwright",
+          "Docker",
+          "GitHub Actions",
+          "GitLab CI/CD",
+        ],
       },
       {
-        title: "Integrações e IA",
-        items: ["Webhooks", "WebSockets", "LangChain", "APIs de IA"],
+        title: "Integrações, automação e IA",
+        items: [
+          "Webhooks",
+          "WebSockets",
+          "LangChain",
+          "Ollama",
+          "Cheerio",
+          "APIs de IA",
+        ],
       },
     ],
   },
