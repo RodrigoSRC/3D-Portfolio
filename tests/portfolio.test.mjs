@@ -60,3 +60,35 @@ test("six draft cases have unique routes and no employer attribution in case cop
     }
   }
 });
+
+test("technical challenges include all six repositories in both languages", () => {
+  const repositories = {
+    BeTalent: "TesteBeTalent",
+    Vituax: "TestTecVix",
+    Devnology: "TesteTraineeCrawler",
+    Gipyware: "fullstack-engineer-test",
+    AeroScan: "testeAeroScan",
+    Cercle: "test-devjr-fullstack-cercle",
+  };
+  for (const locale of ["pt", "en"]) {
+    const items = content[locale].challenges.items;
+    assert.deepEqual(
+      items.map((item) => item.name).sort(),
+      Object.keys(repositories).sort(),
+    );
+    assert.equal(new Set(items.map((item) => item.url)).size, 6);
+    for (const item of items) {
+      const url = new URL(item.url);
+      assert.equal(url.origin, "https://github.com");
+      assert.equal(
+        url.pathname.split("/").slice(0, 3).join("/"),
+        `/RodrigoSRC/${repositories[item.name]}`,
+      );
+    }
+    assert.ok(
+      items
+        .find((item) => item.name === "Cercle")
+        .url.endsWith("/tree/feat/resale-cancel-order-item"),
+    );
+  }
+});
