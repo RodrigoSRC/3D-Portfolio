@@ -1,8 +1,23 @@
-# React + Vite
+# Rodrigo Simões · Editor Essencial
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Portfólio full stack em português e inglês, com cases profissionais, desafios técnicos, serviços e currículos.
 
-Currently, two official plugins are available:
+```sh
+npm install
+npm run dev
+npm test
+npm run lint
+npm run build
+```
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- `/pt` e `/en`: home; `/pt/cases/resumable-registration` e equivalente em inglês: exemplo de case.
+- `src/content/pt.js` e `en.js`: traduções e conteúdo. Os slugs permanecem iguais nos dois idiomas.
+- `public/cv/`: PDFs fornecidos pelo autor; download principal acompanha o idioma, com ambas as versões disponíveis.
+- `src/portfolio/`: interface e diagramas em HTML/CSS, sem dependência de WebGL na renderização.
+- `vercel.json`: rewrites para acesso direto às páginas, sem interceptar os arquivos dos currículos.
+
+O rascunho reúne quatro cases em destaque e dois complementares, em PT/EN. Os relatos profissionais usam descrições de alto nível e atribuição genérica à contribuição em equipe; as ilustrações são conceituais. Isso não constitui autorização jurídica para divulgação. Histórico profissional e PDFs mantêm identificação da empresa; os PDFs originais precisam de revisão antes de qualquer publicação. O contrato e seu link de acesso não integram o repositório.
+
+BeTalent e Vituax apontam para repositórios públicos. Não há demo anunciada para esses desafios. Barber Pro não integra a seleção atual.
+
+Implementação local na branch `codex/editor-essencial`. Nenhum deploy ou push faz parte desta entrega.
